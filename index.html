@@ -1,0 +1,368 @@
+<title>Sampah Tuntas Sukamanah</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="Berita positif dan blog lapangan KKN Tematik Sampah Tuntas Kelompok 181 di Desa Sukamanah, Pangalengan. Gaya santai dengan foto polaroid, catatan angka, beberapa tulisan blog, dan mode malam.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:ital,wght@0,400;0,600;0,800;1,400&display=swap">
+<style>
+/* Concept: a friendly field scrapbook. Rounded sticker cards, tilted polaroid photos, warm paper by day, deep indigo by night. */
+:root {
+  --bg: #FFF6E3;
+  --card: #FFFFFF;
+  --ink: #26301F;
+  --ink-2: #5B6552;
+  --line: #EADFC4;
+  --accent: #1F9E68;
+  --accent-ink: #14724A;
+  --sun: #FFD04D;
+  --pink: #FF8FA3;
+  --sky: #8ED3F5;
+  --on-accent: #FFFFFF;
+  --shadow: 0 6px 0 rgba(38,48,31,.10);
+  --f-display: "Fredoka", "Trebuchet MS", system-ui, sans-serif;
+  --f-body: "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #161A2E; --card: #212743; --ink: #F1EEFF; --ink-2: #B4B3D6; --line: #343C63;
+    --accent: #5FE3A8; --accent-ink: #5FE3A8; --sun: #FFD966; --pink: #FF9BB0; --sky: #7CC8F0;
+    --on-accent: #10162B; --shadow: 0 6px 0 rgba(0,0,0,.35); color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #161A2E; --card: #212743; --ink: #F1EEFF; --ink-2: #B4B3D6; --line: #343C63;
+  --accent: #5FE3A8; --accent-ink: #5FE3A8; --sun: #FFD966; --pink: #FF9BB0; --sky: #7CC8F0;
+  --on-accent: #10162B; --shadow: 0 6px 0 rgba(0,0,0,.35); color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font-family: var(--f-body); font-size: 1.06rem; line-height: 1.7;
+  padding: 0 max(16px, env(safe-area-inset-right, 0px)) 4rem max(16px, env(safe-area-inset-left, 0px));
+  transition: background .3s, color .3s;
+}
+.wrap { max-width: 1080px; margin-inline: auto; }
+img { display: block; width: 100%; height: auto; }
+a { color: var(--accent-ink); font-weight: 800; }
+h1, h2, h3 { font-family: var(--f-display); font-weight: 600; line-height: 1.15; margin: 0; text-wrap: balance; }
+p { text-wrap: pretty; }
+
+/* top bar */
+.bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1rem; flex-wrap: wrap; }
+.logo { font-family: var(--f-display); font-weight: 700; font-size: 1.1rem; display: flex; align-items: center; gap: .5rem; }
+.logo i { font-style: normal; display: grid; place-items: center; width: 2.1rem; height: 2.1rem; border-radius: 50%; background: var(--accent); color: var(--on-accent); }
+.bar nav { display: flex; gap: .4rem; align-items: center; flex-wrap: wrap; }
+.bar nav a { text-decoration: none; color: var(--ink); font-weight: 800; font-size: .92rem; padding: .35rem .8rem; border-radius: 999px; }
+.bar nav a:hover { background: var(--card); }
+#mode {
+  font: inherit; font-weight: 800; font-size: .92rem; cursor: pointer; color: var(--ink);
+  background: var(--card); border: 2px solid var(--ink); border-radius: 999px; padding: .35rem .9rem;
+  box-shadow: 0 3px 0 var(--ink); display: inline-flex; gap: .4rem; align-items: center;
+}
+#mode:active { transform: translateY(3px); box-shadow: 0 0 0 var(--ink); }
+
+/* hero */
+.head { padding-block: clamp(1.5rem, 5vw, 3.5rem) 2rem; display: grid; gap: 2rem; grid-template-columns: minmax(0,1fr); align-items: center; }
+.pill { display: inline-block; font-weight: 800; font-size: .85rem; background: var(--sun); color: #26301F; padding: .25rem .8rem; border-radius: 999px; transform: rotate(-2deg); margin-bottom: 1rem; }
+h1 { font-size: clamp(2rem, 5.2vw, 3.6rem); letter-spacing: -.01em; margin-bottom: 1rem; }
+h1 mark { background: linear-gradient(transparent 58%, var(--sun) 58%); color: inherit; padding: 0 .1em; }
+.standfirst { font-size: 1.2rem; color: var(--ink-2); margin: 0 0 1.2rem; max-width: 36rem; }
+.byline { display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; margin: 0; list-style: none; }
+.byline li { background: var(--card); border: 2px solid var(--line); border-radius: 999px; padding: .15rem .8rem; font-size: .85rem; font-weight: 700; color: var(--ink-2); }
+.polaroid { background: var(--card); padding: .7rem .7rem 0; border-radius: 10px; box-shadow: var(--shadow), 0 0 0 2px var(--line); margin: 0; }
+.polaroid img { border-radius: 4px; }
+.polaroid figcaption { font-size: .85rem; line-height: 1.4; color: var(--ink-2); padding: .65rem .3rem .8rem; font-weight: 600; }
+.head .polaroid { transform: rotate(1.6deg); }
+.head .polaroid img { aspect-ratio: 4 / 3; object-fit: cover; }
+@media (min-width: 880px) { .head { grid-template-columns: minmax(0,1.1fr) minmax(0,.9fr); gap: 3rem; } }
+
+/* story */
+.story { display: grid; grid-template-columns: minmax(0,1fr); column-gap: 3rem; padding-top: 2rem; }
+.story > * { grid-column: 1; min-width: 0; }
+.story p { margin: 0 0 1.15rem; max-width: 40rem; }
+.story h2 { font-size: 1.65rem; margin: 2.2rem 0 .8rem; max-width: 32rem; }
+.story h2::before { content: ""; display: inline-block; width: .7rem; height: .7rem; border-radius: 50%; background: var(--pink); margin-right: .55rem; vertical-align: .1em; }
+.story .polaroid { max-width: 40rem; margin: 1.8rem 0; }
+.story .polaroid.l { transform: rotate(-.8deg); }
+.story .polaroid.r { transform: rotate(.8deg); }
+
+.notes { background: var(--sun); color: #26301F; padding: 1.2rem 1.3rem; margin: .5rem 0 1.8rem; max-width: 40rem; border-radius: 18px; transform: rotate(1deg); box-shadow: var(--shadow); }
+.notes h3 { font-size: 1.15rem; margin-bottom: .5rem; }
+.notes dl { margin: 0; }
+.notes dt { font-size: .92rem; line-height: 1.35; padding-top: .6rem; font-weight: 600; }
+.notes dd { margin: 0; font-family: var(--f-display); font-weight: 700; font-size: 1.55rem; line-height: 1.15; padding-bottom: .6rem; border-bottom: 2px dashed rgba(38,48,31,.25); }
+.notes dd:last-of-type { border-bottom: 0; padding-bottom: 0; }
+.notes small { display: block; margin-top: .8rem; font-size: .8rem; line-height: 1.45; }
+
+blockquote.dlh { margin: 1.8rem 0; padding: 1.1rem 1.3rem; max-width: 38rem; background: var(--card); border: 2px solid var(--line); border-left: 8px solid var(--accent); border-radius: 18px; font-family: var(--f-display); font-weight: 500; font-size: 1.3rem; line-height: 1.35; }
+blockquote.dlh cite { display: block; margin-top: .6rem; font: 700 .8rem var(--f-body); color: var(--ink-2); font-style: normal; }
+
+.next { margin: 0 0 1.5rem; padding: 0; list-style: none; max-width: 40rem; display: grid; gap: .6rem; }
+.next li { background: var(--card); border: 2px solid var(--line); border-radius: 14px; padding: .6rem 1rem .6rem 2.8rem; position: relative; }
+.next li::before { content: "✓"; position: absolute; left: .75rem; top: .6rem; width: 1.5rem; height: 1.5rem; border-radius: 50%; background: var(--accent); color: var(--on-accent); font-weight: 800; font-size: .85rem; display: grid; place-items: center; line-height: 1; }
+
+@media (min-width: 960px) {
+  .story { grid-template-columns: minmax(0,40rem) 300px; justify-content: space-between; }
+  .notes { grid-column: 2; grid-row: 1 / span 40; align-self: start; position: sticky; top: 1.5rem; margin: 0; }
+}
+
+/* blog */
+.sec-title { margin: 4rem 0 .4rem; font-size: clamp(1.7rem, 3.4vw, 2.4rem); }
+.sec-sub { margin: 0 0 1.5rem; color: var(--ink-2); max-width: 36rem; }
+.posts { display: grid; gap: 1.4rem; grid-template-columns: minmax(0,1fr); }
+@media (min-width: 720px) { .posts { grid-template-columns: repeat(2, minmax(0,1fr)); } }
+.post { background: var(--card); border: 2px solid var(--line); border-radius: 22px; overflow: hidden; box-shadow: var(--shadow); display: flex; flex-direction: column; }
+.post img { aspect-ratio: 4 / 3; object-fit: cover; }
+.post .b { padding: 1rem 1.2rem 1.3rem; }
+.tag { display: inline-block; font-weight: 800; font-size: .75rem; letter-spacing: .03em; padding: .1rem .65rem; border-radius: 999px; color: #26301F; margin-bottom: .6rem; }
+.t1 { background: var(--sun); } .t2 { background: var(--pink); } .t3 { background: var(--sky); } .t4 { background: #B9E8B0; }
+.post h3 { font-size: 1.3rem; margin-bottom: .5rem; }
+.post p { margin: 0 0 .7rem; font-size: 1rem; line-height: 1.6; }
+.post .meta { margin: 0; font-size: .8rem; color: var(--ink-2); font-weight: 700; }
+.post.wide { grid-column: 1 / -1; }
+@media (min-width: 720px) { .post.wide { flex-direction: row; } .post.wide img { width: 38%; aspect-ratio: auto; height: auto; flex: none; } .post.wide .b { align-self: center; } }
+
+/* gallery */
+.grid { column-count: 1; column-gap: 1.4rem; }
+.grid .polaroid { break-inside: avoid; margin: 0 0 1.4rem; }
+.grid .polaroid:nth-child(3n+1) { transform: rotate(-1.2deg); }
+.grid .polaroid:nth-child(3n+2) { transform: rotate(1deg); }
+.grid .polaroid:nth-child(3n) { transform: rotate(-.4deg); }
+@media (min-width: 560px) { .grid { column-count: 2; } }
+@media (min-width: 900px) { .grid { column-count: 3; } }
+
+/* colophon */
+.colophon { margin-top: 3rem; padding: 1.4rem; background: var(--card); border: 2px solid var(--line); border-radius: 22px; display: grid; gap: 1.2rem; grid-template-columns: minmax(0,1fr); color: var(--ink-2); font-size: .92rem; line-height: 1.55; }
+.colophon p { margin: 0; }
+.colophon b { display: block; color: var(--accent-ink); font-family: var(--f-display); font-size: 1rem; margin-bottom: .2rem; }
+@media (min-width: 760px) { .colophon { grid-template-columns: repeat(3, minmax(0,1fr)); gap: 2rem; } }
+
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+</style>
+
+<div class="wrap">
+  <div class="bar">
+    <div class="logo"><i aria-hidden="true">♻</i> Sampah Tuntas</div>
+    <nav aria-label="Navigasi halaman">
+      <a href="#berita">Berita</a>
+      <a href="#blog">Blog</a>
+      <a href="#dok">Foto</a>
+      <button id="mode" type="button" aria-pressed="false"><span id="mode-i" aria-hidden="true">🌙</span><span id="mode-t">Mode malam</span></button>
+    </nav>
+  </div>
+
+  <header class="head" id="berita">
+    <div>
+      <span class="pill">KKN Kelompok 181 · Pangalengan</span>
+      <h1>Dari dapur ke pabrik: kami <mark>menelusuri jalur sampah</mark> Desa Sukamanah</h1>
+      <p class="standfirst">Mahasiswa Sains Data Tel-U jalan kaki dari gudang pemilahan, titik pembakaran, sampai dapur warga. Ini cerita dan catatannya, apa adanya.</p>
+      <ul class="byline">
+        <li>Ditulis Kelompok 181</li>
+        <li>Kegiatan 24 Okt 2026</li>
+        <li>Dimuat 14 Des 2026</li>
+      </ul>
+    </div>
+    <figure class="polaroid">
+      <img src="img/hero.jpg" alt="Tumpukan karung berisi sampah terpilah di depan gudang, dengan rumah dan petak sayur di belakangnya" width="1600" height="900">
+      <figcaption>Karung sampah terpilah menunggu dikirim, di depan gudang pengolahan Desa Sukamanah.</figcaption>
+    </figure>
+  </header>
+
+  <main class="story">
+    <p>Pada 24 Oktober 2026, mahasiswa S1 Sains Data, Fakultas Informatika, Universitas Telkom, menelusuri jalur sampah di Desa Sukamanah, Kecamatan Pangalengan. Kegiatan ini bagian dari KKN Tematik Sampah Tuntas LLDIKTI Wilayah IV Tahun 2026 yang terintegrasi dengan mata kuliah Kewarganegaraan.</p>
+    <p>Sukamanah masuk dalam cakupan empat desa dengan proyeksi penduduk sekitar 22.000 jiwa. Di sini kami mengamati gudang pemilahan dan titik pembakaran, mewawancarai pengelola, berkunjung ke rumah warga, lalu ikut evaluasi bersama yang memuat arahan Dinas Lingkungan Hidup (DLH).</p>
+
+    <aside class="notes" aria-label="Catatan lapangan">
+      <h3>📝 Catatan lapangan · 24 Okt 2026</h3>
+      <dl>
+        <dt>Titik pengumpulan sampah</dt><dd>±10</dd>
+        <dt>Gudang pemilahan dan pengolahan</dt><dd>1</dd>
+        <dt>Titik pembakaran</dt><dd>3</dd>
+        <dt>Sampah dibakar, dari 270 KK</dt><dd>±25 kuintal</dd>
+        <dt>Rumah tangga yang sudah memilah</dt><dd>3 dari 4</dd>
+        <dt>Rumah tangga yang merasa memilah itu merepotkan</dt><dd>2 dari 4</dd>
+      </dl>
+      <small>Sumber: observasi dan wawancara lapangan. Angka rumah tangga berasal dari empat rumah yang kami temui, bukan sampel seluruh desa.</small>
+    </aside>
+
+    <h2>Peta singkat sampah Sukamanah</h2>
+    <p>Hasil pemetaan: sekitar sepuluh titik pengumpulan dan satu gudang yang memilah serta mengolah sampah, lalu menjual hasil pilahan siap giling langsung ke pabrik. Di tiga titik lain, sampah dibakar. Jumlahnya sekitar 25 kuintal yang berasal dari 270 kartu keluarga.</p>
+    <p>Pembakaran dimulai sekitar pukul tujuh pagi. Plastik yang basah dijemur dulu, dan prosesnya berlangsung satu jam atau lebih sampai habis. Abunya tidak terbuang percuma, tetapi dipakai sebagai pupuk dan untuk pembibitan, dicampur kotoran ayam.</p>
+
+    <h2>Gudang yang digerakkan satu orang</h2>
+    <p>Di gudang, botol plastik dipisahkan menurut jenis, kardus dipilah, dan kardus susu disimpan terpisah. Pengelola menyebut harga botol plastik bisa mencapai Rp7.000 per kilogram, tetapi bisa turun. Kiriman dari area wisata kadang masih membawa sisa cairan, jadi harus dibersihkan dulu.</p>
+    <p>Semua tahap, dari memilah, membersihkan, mengolah, sampai menjual, dikerjakan satu orang. Alat pres hidrolik untuk memadatkan botol belum ada, dan rencana pengadaannya belum terpikirkan. Pengelola berharap warga memilah ke empat kategori sejak dari rumah.</p>
+
+    <figure class="polaroid l">
+      <img src="img/gudang.jpg" alt="Bagian dalam gudang pemilahan: tumpukan kardus, karung, botol plastik, dan sepeda motor" width="1400" height="1050">
+      <figcaption>Dalam gudang: kardus, botol plastik, dan karung hasil pilahan berbagi satu ruang.</figcaption>
+    </figure>
+
+    <h2>Di rumah, memilah sudah dimulai</h2>
+    <p>Dari empat rumah tangga yang kami temui, tiga sudah berinisiatif memilah. Botol plastik dikumpulkan lalu dijual, sisa makanan diberikan ke ayam atau sapi, dan sebagian organik dimanfaatkan lewat biopori serta pupuk. Sampah sisa atau residu paling sering masih dibakar di lahan sendiri.</p>
+    <p>Dua dari empat rumah tangga bilang memilah itu merepotkan, dan ada warga yang belum tahu bank sampah maupun lokasi tempat pembuangan sementara. Saat kunjungan door to door, kami menyampaikan bahwa pengelolaan di rumah sudah cukup baik. Tapi membakar di sekitar rumah berisiko bagi keselamatan keluarga dan lingkungan, jadi sampah anorganik sebaiknya diserahkan ke bank sampah.</p>
+
+    <h2>Arahan dari hulu</h2>
+    <p>Pada evaluasi bersama, DLH menegaskan arah program kolaborasi ini: mengurangi sampah dari hulu. Menurut paparan DLH, di hilir TPA Sarimukti sudah kelebihan kapasitas lebih dari 1.500 persen, sehingga kebiasaan memilah di desa dan rumah tangga jadi kunci.</p>
+
+    <blockquote class="dlh">
+      Pengolahan sampah dari hulu perlu ditegakkan, dan masyarakat harus mulai terbiasa memilah sesuai kategori.
+      <cite>Ringkasan arahan DLH · evaluasi bersama, 24 Oktober 2026</cite>
+    </blockquote>
+
+    <figure class="polaroid r">
+      <img src="img/balai-1.jpg" alt="Pemaparan di aula Pemerintahan Desa Sukamanah dengan spanduk selamat datang dan tiga pembicara di meja" width="1400" height="1050">
+      <figcaption>Sesi pemaparan di aula Pemerintahan Desa Sukamanah.</figcaption>
+    </figure>
+
+    <h2>Tahap dua, dari jauh</h2>
+    <p>Di Tahap 2 kami tidak turun ke lapangan. Lewat pesan WhatsApp pada 27 November 2026, seorang warga yang sebelumnya kami wawancarai menyatakan masih memilah sampahnya. Jawaban ini berasal dari satu narasumber dan belum mewakili seluruh warga. Perubahan perilaku juga belum bisa diukur, karena penimbangan rutin pada rumah tangga yang sama belum dilakukan.</p>
+
+    <h2>Yang dibutuhkan berikutnya</h2>
+    <ul class="next">
+      <li>Tambahan tenaga kerja dan alat pres untuk gudang pengolahan.</li>
+      <li>Informasi jelas soal lokasi bank sampah dan TPS untuk warga.</li>
+      <li>Edukasi pemilahan empat kategori dan bahaya pembakaran terbuka.</li>
+      <li>Pemanfaatan sampah organik untuk pakan ternak, maggot, dan biopori.</li>
+      <li>Penimbangan rutin pada rumah tangga yang sama, dengan kode KK, supaya penurunan sampah bisa dihitung.</li>
+    </ul>
+  </main>
+
+  <section aria-labelledby="blog">
+    <h2 class="sec-title" id="blog">Blog catatan kelompok</h2>
+    <p class="sec-sub">Cerita pendek dari sela-sela kegiatan. Isinya hal-hal kecil yang kami lihat langsung, tanpa kutipan warga dan tanpa nama.</p>
+    <div class="posts">
+      <article class="post">
+        <img src="img/dapur-1.jpg" alt="Keranjang anyaman di sudut dapur berisi kardus paket, kulit pisang, dan bungkus plastik, di samping tabung gas" width="975" height="1300">
+        <div class="b">
+          <span class="tag t1">Dapur</span>
+          <h3>Satu sudut dapur, banyak jenis sampah</h3>
+          <p>Di sudut dapur ini ada keranjang anyaman berisi kardus paket, kulit pisang, tisu, dan bungkus camilan. Organik, kertas, dan plastik bercampur jadi satu. Di situlah pemilahan paling gampang dimulai: cukup satu wadah tambahan.</p>
+          <p class="meta">Kelompok 181 · 24 Okt 2026</p>
+        </div>
+      </article>
+      <article class="post">
+        <img src="img/dapur-2.jpg" alt="Tempat sampah berkantong hitam berisi botol plastik di sudut dapur" width="975" height="1300">
+        <div class="b">
+          <span class="tag t4">Sudah memilah</span>
+          <h3>Botol plastik punya tempat sendiri</h3>
+          <p>Di rumah yang sama, botol plastik sudah dikumpulkan di tempat terpisah. Kebiasaan kecil seperti ini yang membuat botol bisa dijual ke pengepul, dan jadi alasan tiga dari empat rumah yang kami datangi tercatat sudah memilah.</p>
+          <p class="meta">Kelompok 181 · 24 Okt 2026</p>
+        </div>
+      </article>
+      <article class="post">
+        <img src="img/warung-residu.jpg" alt="Kantong plastik bening berisi bungkus mi instan dan sachet bumbu yang dipegang seorang warga" width="975" height="1300">
+        <div class="b">
+          <span class="tag t2">Residu</span>
+          <h3>Bungkus mi dan sachet: sampah yang bingung ke mana</h3>
+          <p>Plastik kemasan mi instan dan sachet bumbu menumpuk dalam satu kantong. Sampah sisa seperti ini sulit dijual, dan menurut catatan kami residu paling sering berakhir dibakar. Pertanyaan besarnya: kalau tidak dibakar, ke mana?</p>
+          <p class="meta">Kelompok 181 · 24 Okt 2026</p>
+        </div>
+      </article>
+      <article class="post">
+        <img src="img/ayam-2.jpg" alt="Ayam jago dan anak ayam di teras rumah warna hijau tosca dengan kandang bambu" width="979" height="1300">
+        <div class="b">
+          <span class="tag t3">Organik</span>
+          <h3>Ayam, si petugas sisa makanan</h3>
+          <p>Beberapa warga memberikan sisa makanan kepada ayam dan sapi. Cara lama ini sudah mengurangi sampah organik yang masuk ke tempat sampah. Tinggal dilengkapi biopori atau maggot untuk sisa yang tidak dimakan hewan.</p>
+          <p class="meta">Kelompok 181 · 24 Okt 2026</p>
+        </div>
+      </article>
+      <article class="post wide">
+        <img src="img/pembakaran.jpg" alt="Bekas pembakaran sampah berupa abu dan sisa plastik di tanah dekat semak" width="619" height="1100">
+        <div class="b">
+          <span class="tag t2">Pembakaran</span>
+          <h3>Setelah asap hilang, yang tersisa adalah abu</h3>
+          <p>Di bekas pembakaran terlihat abu bercampur serpihan plastik dan kertas aluminium yang tidak ikut habis. Warga memakai abunya untuk pupuk dan pembibitan. Kami menyampaikan bahwa membakar sampah anorganik berisiko, dan sampah yang dibakar tidak dihitung sebagai pengurangan sampah.</p>
+          <p class="meta">Kelompok 181 · 24 Okt 2026</p>
+        </div>
+      </article>
+      <article class="post wide">
+        <div class="b">
+          <span class="tag t1">Di balik layar</span>
+          <h3>Kenapa anak Sains Data ikut urusan sampah?</h3>
+          <p>Karena sampah juga soal angka. Penurunan sampah dihitung dengan membandingkan rumah tangga yang sama pada periode yang sebanding. Catatan aplikasi pendataan kami untuk Oktober dan November sudah ada, tetapi belum sebanding, jadi kami belum berani menyebut ada penurunan. Itu pelajaran terbesar kami: data yang jujur lebih berguna daripada angka yang bagus.</p>
+          <p class="meta">Kelompok 181 · 14 Des 2026</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section aria-labelledby="dok">
+    <h2 class="sec-title" id="dok">Album lapangan</h2>
+    <p class="sec-sub">Foto-foto yang tidak memperlihatkan wajah warga.</p>
+    <div class="grid">
+      <figure class="polaroid">
+        <img src="img/saung.jpg" alt="Kantong plastik hitam dan kardus terikat tersimpan di sebuah saung berbahan kayu dan bambu" width="825" height="1100">
+        <figcaption>Kantong sampah dan kardus terikat tersimpan di sebuah saung.</figcaption>
+      </figure>
+      <figure class="polaroid">
+        <img src="img/tempat-sampah.jpg" alt="Tempat sampah berlapis kantong hitam berisi botol plastik di sudut dapur" width="825" height="1100">
+        <figcaption>Tempat sampah di dapur salah satu rumah tangga.</figcaption>
+      </figure>
+      <figure class="polaroid">
+        <img src="img/ayam.jpg" alt="Ayam di halaman permukiman dengan kandang bambu dan karung di teras rumah" width="825" height="1100">
+        <figcaption>Ayam di permukiman. Sebagian rumah memberi sisa makanan ke ternak.</figcaption>
+      </figure>
+      <figure class="polaroid">
+        <img src="img/ayam-3.jpg" alt="Ayam jago berdiri di halaman tanah depan rumah warga, anak ayam di teras" width="975" height="1300">
+        <figcaption>Halaman yang sama dari sudut lain. Ada serpihan plastik di tanah.</figcaption>
+      </figure>
+      <figure class="polaroid">
+        <img src="img/balai-2.jpg" alt="Pembicara memegang mikrofon di aula desa, dua pembicara lain duduk di sampingnya" width="1400" height="788">
+        <figcaption>Pemaparan dan diskusi di aula desa.</figcaption>
+      </figure>
+      <figure class="polaroid">
+        <img src="img/hero.jpg" alt="Tumpukan karung sampah terpilah di depan gudang dengan petak sayur dan pegunungan di belakangnya" width="1600" height="900">
+        <figcaption>Karung sampah terpilah di depan gudang, berlatar petak sayur dan pegunungan.</figcaption>
+      </figure>
+      <figure class="polaroid">
+        <img src="img/gudang.jpg" alt="Bagian dalam gudang dengan kardus, karung, dan botol plastik" width="1400" height="1050">
+        <figcaption>Gudang pemilahan dilihat dari dalam. Botol plastik ditumpuk di lantai.</figcaption>
+      </figure>
+      <figure class="polaroid">
+        <img src="img/dapur-1.jpg" alt="Keranjang anyaman berisi kardus, kulit pisang, dan bungkus plastik di samping tabung gas" width="975" height="1300">
+        <figcaption>Keranjang sampah campur di sudut dapur.</figcaption>
+      </figure>
+      <figure class="polaroid">
+        <img src="img/dapur-2.jpg" alt="Tempat sampah berkantong hitam berisi botol plastik di dapur" width="975" height="1300">
+        <figcaption>Botol plastik dikumpulkan terpisah dari sampah lain.</figcaption>
+      </figure>
+      <figure class="polaroid">
+        <img src="img/warung-residu.jpg" alt="Kantong plastik bening berisi bungkus mi instan dan sachet bumbu" width="975" height="1300">
+        <figcaption>Sebakul residu: bungkus mi dan sachet bumbu.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <footer class="colophon">
+    <p><b>Penulis</b>Kelompok 181, KKN Tematik Sampah Tuntas LLDIKTI Wilayah IV 2026. Program Studi S1 Sains Data, Fakultas Informatika, Universitas Telkom.</p>
+    <p><b>Sumber</b>Observasi dan wawancara lapangan, 24 Oktober 2026. Pesan WhatsApp, 27 November 2026. Arahan DLH pada evaluasi bersama.</p>
+    <p><b>Privasi</b>Identitas warga disamarkan. Foto yang memperlihatkan wajah warga tidak dimuat. Semua foto dan data berasal dari kegiatan kelompok.</p>
+  </footer>
+</div>
+
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById('mode'), txt = document.getElementById('mode-t'), ic = document.getElementById('mode-i');
+  var mq = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+  function current() { var t = root.getAttribute('data-theme'); return t || (mq && mq.matches ? 'dark' : 'light'); }
+  function paint() {
+    var d = current() === 'dark';
+    btn.setAttribute('aria-pressed', d ? 'true' : 'false');
+    txt.textContent = d ? 'Mode siang' : 'Mode malam';
+    ic.textContent = d ? '☀️' : '🌙';
+  }
+  try { var s = localStorage.getItem('st-theme'); if (s === 'dark' || s === 'light') root.setAttribute('data-theme', s); } catch (e) {}
+  paint();
+  btn.addEventListener('click', function () {
+    var next = current() === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('st-theme', next); } catch (e) {}
+    paint();
+  });
+})();
+</script>
